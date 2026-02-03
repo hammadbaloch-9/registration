@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT Admission Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="header">
+            <img src="https://www.saylaniwelfare.com/static/media/logo_saylaniwelfare.22bf709605809177256c.png" alt="Saylani Logo">
+            <h1>SMIT Admission Form</h1>
+            <p>Register Your Self</p>
+        </div>
+
+        <form action="#">
+            <div class="row">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="First Name" required>
+                </div>
+                <div class="input-group">
+                    <label>Father Name</label>
+                    <input type="text" placeholder="Father Name" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="example@mail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="number" placeholder="+92xx-xxxxxxx" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Select Course</label>
+                <select required>
+                    <option value="">-- Choose a Course --</option>
+                    <option value="WMA">Web & Mobile App Development</option>
+                    <option value="Python">Python & AI</option>
+                    <option value="Graphics">Graphic Designing</option>
+                    <option value="CCNA">CCNA Networking</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Address</label>
+                <textarea rows="3" placeholder="Address" minlength="150" maxlength="300"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+    </div>
+
+</body>
+</html>
